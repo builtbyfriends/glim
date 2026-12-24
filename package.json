@@ -1,0 +1,27 @@
+{
+  "name": "@builtbyfriends/glim",
+  "version": "0.1.0",
+  "description": "Procedural melted-glass characters in raw Bun + Apple Metal — zero browser, zero WebView, zero C/Swift/Rust toolchain.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "bun run src/main.ts",
+    "states": "bun run src/main.ts --mode=states",
+    "morphs": "bun run src/main.ts --mode=morphs",
+    "grid": "bun run src/main.ts --view=grid",
+    "bench": "bun run scripts/bench.ts",
+    "build": "bun run scripts/build.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "engines": {
+    "bun": ">=1.5.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.8.0"
+  }
+}
